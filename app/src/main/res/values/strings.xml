@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Screen Studio</string>
+    <string name="brand_full_name">CodeSun Screen Studio</string>
+    <string name="brand_developer">CodeSun</string>
+    <string name="brand_tagline">Excellence in Every Line</string>
+    <string name="notification_channel_recording">Screen Recording</string>
+    <string name="notification_channel_recording_desc">Controls and status for active screen recordings</string>
+    <string name="notification_channel_overlay">Floating Controls</string>
+    <string name="notification_channel_overlay_desc">Status for the floating recording toolbar</string>
+</resources>

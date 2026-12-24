@@ -1,0 +1,6 @@
+{
+  "name": "CodeSun Screen Studio",
+  "description": "Offline-first native Android screen recording, live annotation, screenshot, and video editing studio by CodeSun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
